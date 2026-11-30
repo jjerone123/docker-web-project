@@ -94,13 +94,20 @@ docker inspect my-web-container
 
 ## Screenshots
 
-Project evidence is available in the `screenshots/` directory.
+### 1. Docker Deployment Verification
+![Docker Deployment](screenshots/01-docker-deployment-verification.png)
 
-- Docker deployment verification
-- Container management
-- Docker images and containers
-- Nginx website deployment
-- Dockerfile configuration
+### 2. Container Management
+![Container Management](screenshots/02-docker-container-management.png)
+
+### 3. Docker Images and Containers
+![Docker Images](screenshots/03-docker-images-and-containers.png)
+
+### 4. Nginx Website Deployment
+![Nginx Website](screenshots/08-docker-nginx-website.png)
+
+### 5. Dockerfile Configuration
+![Dockerfile](screenshots/09-dockerfile-configuration.png)
 
 ## Skills Demonstrated
 
