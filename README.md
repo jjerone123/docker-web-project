@@ -243,3 +243,84 @@ Verified that the Nginx web application loaded successfully in the browser.
 Successfully implemented an automated Docker image publishing pipeline using GitHub Actions and Docker Hub.
 
 The project demonstrates the ability to build, publish, retrieve, and deploy container images through an automated workflow.
+
+# Project 10: Kubernetes Deployment and Operations
+
+## Project Overview
+
+Deployed the Docker Hub web application to a Kubernetes cluster using Killercoda. Practiced managing application replicas, container health, resource allocation, networking, rolling updates, and rollbacks.
+
+## Container Image
+
+Docker Hub image:
+
+`jjerone123/my-web-project:v2`
+
+## Kubernetes Deployment
+
+Created a Kubernetes Deployment named `my-web-project` and configured three replicas.
+
+Practiced:
+- Creating and managing Deployments
+- Scaling from 3 to 5 replicas and back to 3
+- Inspecting Pods and ReplicaSets
+- Monitoring rollout status
+- Using Kubernetes self-healing behavior
+
+## Health Checks and Resource Management
+
+Configured:
+
+- Readiness probe using HTTP GET on port 80
+- Liveness probe using HTTP GET on port 80
+- CPU request: 50m
+- CPU limit: 200m
+- Memory request: 32Mi
+- Memory limit: 64Mi
+
+## Kubernetes Networking
+
+Created a NodePort Service named `my-web-project`.
+
+- Service type: NodePort
+- Service port: 80
+- Target port: 80
+- Observed NodePort: 30416
+- Verified three registered application endpoints
+
+Tested application connectivity from inside the Kubernetes cluster using a temporary curl container.
+
+The website returned the expected HTML, including:
+
+`Version 2 - Kubernetes Deployment Successful`
+
+## Rolling Updates and Rollbacks
+
+Performed a rolling update from the Version 2 image to the `latest` image.
+
+Successfully used:
+
+`kubectl rollout undo deployment/my-web-project`
+
+Verified that Kubernetes restored the Version 2 image and returned the deployment to three available replicas.
+
+## Skills Demonstrated
+
+- Kubernetes Deployments
+- Pod and ReplicaSet management
+- Horizontal replica scaling
+- Readiness and liveness probes
+- CPU and memory requests and limits
+- Kubernetes Services and NodePort
+- Service endpoints
+- Application connectivity testing
+- Rolling updates
+- Deployment rollback
+- Container image management
+- Kubernetes troubleshooting
+
+## Project Outcome
+
+Successfully deployed and operated a containerized web application on Kubernetes.
+
+Demonstrated application scaling, health monitoring, networking, resource management, rolling updates, and recovery through deployment rollback.
